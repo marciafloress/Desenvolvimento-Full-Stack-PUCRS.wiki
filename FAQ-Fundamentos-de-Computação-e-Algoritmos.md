@@ -11,3 +11,7 @@ São eles: ﻿
 * https://www.dropbox.com/sh/w8x9os2f5a2oqdy/AAAKvVxrQn0vAP0K1qxr-6Sma?dl=0 e
 
 * https://www.dropbox.com/sh/iabpto6xkhjd5bd/AADxVhltjBDSUu3DP8eYAjkxa?dl=0. Façam os downloads e códigos, abrir com notepad++. Abraço!!!
+
+Comentário: Galera tenho uma dica pra vocês, no vídeo o professor mostrar a execução utilizando o prompt de comando (cmd) , sempre rodando o comando "node" e chamando o arquivo a ser executado, tem uma extensão no vscode chamada de Code Runner,  que facilita muito a execução desse comando, basta instalar a extensão e utilizar as teclas de atalho  Ctrl+Alt+N.
+
+Resposta ao Comentário: Nodemon também é bastante utilizado... Só instalar via terminar. 
