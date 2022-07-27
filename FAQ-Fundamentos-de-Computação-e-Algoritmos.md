@@ -15,3 +15,7 @@ São eles: ﻿
 Comentário: Galera tenho uma dica pra vocês, no vídeo o professor mostrar a execução utilizando o prompt de comando (cmd) , sempre rodando o comando "node" e chamando o arquivo a ser executado, tem uma extensão no vscode chamada de Code Runner,  que facilita muito a execução desse comando, basta instalar a extensão e utilizar as teclas de atalho  Ctrl+Alt+N.
 
 Resposta ao Comentário: Nodemon também é bastante utilizado... Só instalar via terminar. 
+
+Pergunta 3: Professor, no exemplo sobre Vetor (array), o senhor iniciou a sequência de fibonacci a partir do índice 1. Isso irá deixar o primeiro índice do vetor vazio, certo? Isso era planejado no exemplo?
+
+Resposta 3: No exemplo do Vetor (Array) da sequência Fibonacci, sabendo que Array é um recurso indexado e podendo acessar a posição que se quer, para se ter o acesso tanto a leitura quanto a escrita, foram incluídos 2 valores na vetor, mesmo este sendo criado como nulo. O vetor parte da posição três e vai até a posição 20, sem a inclusão do valor 20. O cálculo do Fibonacci na posição i começa em três e vai aumentando conforme o cálculo para esta sequência. Assim, os índices não ficarão vazios, pois o vetor é iniciado na posição três e não na zero, com o valor 1. Abraço!! 
