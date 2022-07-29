@@ -19,3 +19,7 @@ Resposta ao Comentário: Nodemon também é bastante utilizado... Só instalar v
 Pergunta 3: Professor, no exemplo sobre Vetor (array), o senhor iniciou a sequência de fibonacci a partir do índice 1. Isso irá deixar o primeiro índice do vetor vazio, certo? Isso era planejado no exemplo?
 
 Resposta 3: No exemplo do Vetor (Array) da sequência Fibonacci, sabendo que Array é um recurso indexado e podendo acessar a posição que se quer, para se ter o acesso tanto a leitura quanto a escrita, foram incluídos 2 valores na vetor, mesmo este sendo criado como nulo. O vetor parte da posição três e vai até a posição 20, sem a inclusão do valor 20. O cálculo do Fibonacci na posição i começa em três e vai aumentando conforme o cálculo para esta sequência. Assim, os índices não ficarão vazios, pois o vetor é iniciado na posição três e não na zero, com o valor 1. Abraço!! 
+
+Pergunta 4: Se tentarmos acessar o índice fibonacci[0], o retorno é undefined. Fiquei na dúvida se isso era proposital?
+
+Resposta 4: Na verdade é proposital, levando em consideração que o Fibonacci inicia com 0, 1, 1, 2 e assim, sucessivamente. Diante disto se inicializar o i com 3 no for, realmente não haverá índice 0 e 1 no vetor, certo? Me explica, com um pouco mais de clareza, tu inicializou o i com zero? ou com três? Aguardo. Abraço!
