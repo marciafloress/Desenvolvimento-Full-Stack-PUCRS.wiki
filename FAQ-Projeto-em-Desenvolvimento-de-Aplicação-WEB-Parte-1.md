@@ -15,6 +15,10 @@ Pergunta 1 - Vi que no cronograma do curso esta previsto o estudo de REACT e iss
 
 Resposta 1 - Vocês terão aulas de React para aprender a utilizar no desenvolvimento dos projetos, logo, o ideal é que utilize React. 
 
-Pergunta 2 - Eu estou me atualizando do curso pois estive ausente por problemas de saúde na família. Consigo um link ativo do grupo do Whatsapp? 
+Pergunta 2 - Se fizer em outra tecnologia teria alguma penalidade na nota final? 
 
-Resposta 2 - O link para o Whatsapp é https://chat.whatsapp.com/Hq0URLZQ1QAEPC62cdk0HJ.
+Resposta 2 - Podes usar Vue.js sim, não acarreta nenhuma penalidade na nota final.
+
+Pergunta 3 - Eu estou me atualizando do curso pois estive ausente por problemas de saúde na família. Consigo um link ativo do grupo do Whatsapp? 
+
+Resposta 3 - O link para o Whatsapp é https://chat.whatsapp.com/Hq0URLZQ1QAEPC62cdk0HJ.
