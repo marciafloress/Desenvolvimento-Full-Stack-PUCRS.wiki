@@ -14,3 +14,7 @@ Veja em: Segue Github: https://github.com/marciafloress/Desenvolvimento-Full-Sta
 Pergunta 1 - Vi que no cronograma do curso esta previsto o estudo de REACT e isso me gerou uma dúvida, é obrigatório que o projeto seja desenvolvido em React? Pergunto isso pois atualmente já tenho um conhecimento em VueJs e teria que aprender totalmente do zero React?
 
 Resposta 1 - Vocês terão aulas de React para aprender a utilizar no desenvolvimento dos projetos, logo, o ideal é que utilize React. 
+
+Pergunta 2 - Eu estou me atualizando do curso pois estive ausente por problemas de saúde na família. Consigo um link ativo do grupo do Whatsapp? 
+
+Resposta 2 - O link para o Whatsapp é https://chat.whatsapp.com/Hq0URLZQ1QAEPC62cdk0HJ.
