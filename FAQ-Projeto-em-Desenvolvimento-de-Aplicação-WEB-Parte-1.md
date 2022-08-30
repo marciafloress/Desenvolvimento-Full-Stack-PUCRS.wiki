@@ -22,3 +22,7 @@ Resposta 2 - Podes usar Vue.js sim, não acarreta nenhuma penalidade na nota fin
 Pergunta 3 - Eu estou me atualizando do curso pois estive ausente por problemas de saúde na família. Consigo um link ativo do grupo do Whatsapp? 
 
 Resposta 3 - O link para o Whatsapp é https://chat.whatsapp.com/Hq0URLZQ1QAEPC62cdk0HJ.
+
+Pergunta 4 - Os alunos tem acesso ao repositório das soluções apresentadas na aula? Gostaria de ler o código com calma. 
+
+Resposta 4 - O ideal é que tu baixes o VS Code, crie o s projetos e faça os códigos para praticar. O link para o repositório de códigos que temos, por hora, devido a problemas de visualização são estes: [https://www.dropbox.com/sh/w8x9os2f5a2oqdy/AAAKvVxrQn0vAP0K1qxr-6Sma?dl=0 e https://www.dropbox.com/sh/iabpto6xkhjd5bd/AADxVhltjBDSUu3DP8eYAjkxa?dl=0](https://www.dropbox.com/sh/w8x9os2f5a2oqdy/AAAKvVxrQn0vAP0K1qxr-6Sma?dl=0%C2%A0e%C2%A0https://www.dropbox.com/sh/iabpto6xkhjd5bd/AADxVhltjBDSUu3DP8eYAjkxa?dl=0). No GitHub foi criado FAQ para dúvidas frequentes: https://github.com/marciafloress/Desenvolvimento-Full-Stack-PUCRS/wiki. 
