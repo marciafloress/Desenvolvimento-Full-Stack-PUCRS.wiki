@@ -25,4 +25,4 @@ Resposta 3 - O link para o Whatsapp é https://chat.whatsapp.com/Hq0URLZQ1QAEPC6
 
 Pergunta 4 - Os alunos tem acesso ao repositório das soluções apresentadas na aula? Gostaria de ler o código com calma. 
 
-Resposta 4 - O ideal é que tu baixes o VS Code, crie o s projetos e faça os códigos para praticar. O link para o repositório de códigos que temos, por hora, devido a problemas de visualização são estes: [https://www.dropbox.com/sh/w8x9os2f5a2oqdy/AAAKvVxrQn0vAP0K1qxr-6Sma?dl=0 e https://www.dropbox.com/sh/iabpto6xkhjd5bd/AADxVhltjBDSUu3DP8eYAjkxa?dl=0](https://www.dropbox.com/sh/w8x9os2f5a2oqdy/AAAKvVxrQn0vAP0K1qxr-6Sma?dl=0%C2%A0e%C2%A0https://www.dropbox.com/sh/iabpto6xkhjd5bd/AADxVhltjBDSUu3DP8eYAjkxa?dl=0). No GitHub foi criado FAQ para dúvidas frequentes: https://github.com/marciafloress/Desenvolvimento-Full-Stack-PUCRS/wiki. 
+Resposta 4 - Os códigos estão na Sala Virtual , em materiais de aula.
