@@ -23,3 +23,7 @@ Resposta 3: No exemplo do Vetor (Array) da sequência Fibonacci, sabendo que Arr
 Pergunta 4: Se tentarmos acessar o índice fibonacci[0], o retorno é undefined. Fiquei na dúvida se isso era proposital?
 
 Resposta 4: Na verdade é proposital, levando em consideração que o Fibonacci inicia com 0, 1, 1, 2 e assim, sucessivamente. Diante disto se inicializar o i com 3 no for, realmente não haverá índice 0 e 1 no vetor, certo? Me explica, com um pouco mais de clareza, tu inicializou o i com zero? ou com três? Aguardo. Abraço!
+
+Pergunta 5: A apresentação do professor estará disponível para download?
+
+Resposta 5: Pelo App tu consegue fazer o download sim. 
