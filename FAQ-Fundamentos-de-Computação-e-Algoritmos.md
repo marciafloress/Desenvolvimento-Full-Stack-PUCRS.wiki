@@ -27,3 +27,7 @@ Resposta 4: Na verdade é proposital, levando em consideração que o Fibonacci 
 Pergunta 5: A apresentação do professor estará disponível para download?
 
 Resposta 5: Pelo App tu consegue fazer o download sim. 
+
+Pergunta 6 -  Fiz o download do material no app, mas não encontro onde ficou gravado o download.
+
+Resposta 6 - Está em File --> Downloads.
