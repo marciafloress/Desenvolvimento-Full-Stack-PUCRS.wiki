@@ -12,9 +12,9 @@ São eles: ﻿
 
 * https://www.dropbox.com/sh/iabpto6xkhjd5bd/AADxVhltjBDSUu3DP8eYAjkxa?dl=0. Façam os downloads e códigos, abrir com notepad++. Abraço!!!
 
-Comentário: Galera tenho uma dica pra vocês, no vídeo o professor mostrar a execução utilizando o prompt de comando (cmd) , sempre rodando o comando "node" e chamando o arquivo a ser executado, tem uma extensão no vscode chamada de Code Runner,  que facilita muito a execução desse comando, basta instalar a extensão e utilizar as teclas de atalho  Ctrl+Alt+N.
+Comentário 1 - Galera tenho uma dica pra vocês, no vídeo o professor mostrar a execução utilizando o prompt de comando (cmd) , sempre rodando o comando "node" e chamando o arquivo a ser executado, tem uma extensão no vscode chamada de Code Runner,  que facilita muito a execução desse comando, basta instalar a extensão e utilizar as teclas de atalho  Ctrl+Alt+N.
 
-Resposta ao Comentário: Nodemon também é bastante utilizado... Só instalar via terminar. 
+Resposta 1 - Nodemon também é bastante utilizado... Só instalar via terminar. 
 
 Pergunta 3: Professor, no exemplo sobre Vetor (array), o senhor iniciou a sequência de fibonacci a partir do índice 1. Isso irá deixar o primeiro índice do vetor vazio, certo? Isso era planejado no exemplo?
 
@@ -31,3 +31,7 @@ Resposta 5: Pelo App tu consegue fazer o download sim.
 Pergunta 6 -  Fiz o download do material no app, mas não encontro onde ficou gravado o download.
 
 Resposta 6 - Está em File --> Downloads.
+
+Comentário 2 - Essas aulas são muito importantes, porém as explicações do conteúdo dos slides, principalmente dos códigos, deveriam aparecer em tela cheia pra gente. O pessoal da edição deveria se atentar a isso. Abriram muito a câmera e não enxergamos nada.
+
+Resposta 2 - Se tu forem em Material da disciplina terás acesso aos códigos.
