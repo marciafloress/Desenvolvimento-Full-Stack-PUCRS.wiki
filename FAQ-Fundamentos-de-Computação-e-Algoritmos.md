@@ -35,3 +35,7 @@ Resposta 6 - Está em File --> Downloads.
 Comentário 2 - Essas aulas são muito importantes, porém as explicações do conteúdo dos slides, principalmente dos códigos, deveriam aparecer em tela cheia pra gente. O pessoal da edição deveria se atentar a isso. Abriram muito a câmera e não enxergamos nada.
 
 Resposta 2 - Se tu forem em Material da disciplina terás acesso aos códigos.
+
+Pergunta 7 - Eu tenho uma pergunta sobre a questão onde se questiona o nome de entrada e saida de dados, onde em geral entrada e saída de dados são ditas como: INPUT como entrada e OUTPUT como saída e na pergunta diz como, Prompt e Alert. Já que, sempre que questionamos uma entrada de dados, dizemos INPUT e Saída como OUTPUT. Eu realmente não entendi a abordagem desta questão. Bem, Prompt e Alert também não são as melhores formas dentro de um sistema web para trabalhar com entrada e saída de dados, mesmo que, usados de uma forma clara e explicativa durante a aula.
+
+Resposta 7 - O Prompt e Alert são utilizadas em soluções que utilizam Javascript. é uma forma de retorna uma mensagem para o usuário final, que funciona muito bem, pois o mesmo, tem a resposta de saída em uma caixa padrão do Javascript, logo é uma outra forma de "fazer" diferente de Input e Output.
