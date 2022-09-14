@@ -26,3 +26,7 @@ Resposta 3 - O link para o Whatsapp é https://chat.whatsapp.com/Hq0URLZQ1QAEPC6
 Pergunta 4 - Os alunos tem acesso ao repositório das soluções apresentadas na aula? Gostaria de ler o código com calma. 
 
 Resposta 4 - Os códigos estão na Sala Virtual , em materiais de aula.
+
+Pergunta 5 - Onde ficam armazenados os downloads realizados, via App do Curso, no caso de IOS?
+
+Resposta 5 - Em IOS os arquivos ficam em: arquivos (default da apple) -> meu iphone -> ﻿pasta pucrs online.
