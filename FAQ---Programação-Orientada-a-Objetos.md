@@ -1,3 +1,5 @@
+## Comentários e Perguntas:
+
 Comentário 1 -  Ainda vemos em vários sistemas (utilitários do windows, visual studio, delphi, etc) o uso de programação estruturada, usando o "velho" GOTO e tudo mais, como exemplo nos arquivos BATCH (*.BAT):
 
 * O exemplo abaixo exibe computadores na rede e seus usuários conectados:
