@@ -14,6 +14,10 @@ São eles: ﻿
 
 Comentário 1 - Galera tenho uma dica pra vocês, no vídeo o professor mostrar a execução utilizando o prompt de comando (cmd) , sempre rodando o comando "node" e chamando o arquivo a ser executado, tem uma extensão no vscode chamada de Code Runner,  que facilita muito a execução desse comando, basta instalar a extensão e utilizar as teclas de atalho  Ctrl+Alt+N.
 
+Pergunta 9 - Na linha 31 do algoritmo de lista encadeada (var MyLL = new LinkedList();), se por uma questão de boas práticas eu quisesse declarar esta variável como const, os métodos da classe de adição ainda funcionariam corretamente?
+
+Resposta 9 - Sim, pode ser declarada como const. Os métodos da classe funcionam corretamente.
+
 Resposta 1 - Nodemon também é bastante utilizado... Só instalar via terminar. 
 
 Pergunta 3: Professor, no exemplo sobre Vetor (array), o senhor iniciou a sequência de fibonacci a partir do índice 1. Isso irá deixar o primeiro índice do vetor vazio, certo? Isso era planejado no exemplo?
